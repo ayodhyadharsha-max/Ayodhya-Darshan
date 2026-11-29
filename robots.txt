@@ -1,5 +1,11 @@
 User-agent: *
 Allow: /
+# Disallow internal scripts & non-public directories
+Disallow: /scripts/
+Disallow: /ayodhya-landing-main/
+Disallow: /screenshots/
+Disallow: /node_modules/
+Disallow: /uploads/
 
 # Googlebot & Google AdSense Crawlers
 User-agent: Googlebot
