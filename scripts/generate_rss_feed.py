@@ -1,5 +1,6 @@
 import os
 import re
+from html import unescape
 from xml.sax.saxutils import escape
 
 def generate_rss():
@@ -15,20 +16,20 @@ def generate_rss():
         with open(file_path, "r", encoding="utf-8") as f:
             content = f.read()
             
-        title_match = re.search(r'<title>(.*?)</title>', content, re.IGNORECASE)
-        title = title_match.group(1) if title_match else filename.replace('.html', '').replace('-', ' ').title()
+        title_match = re.search(r'<title>(.*?)</title>', content, re.IGNORECASE | re.DOTALL)
+        title = title_match.group(1).strip() if title_match else filename.replace('.html', '').replace('-', ' ').title()
         
-        desc_match = re.search(r'<meta\s+name="description"\s+content="(.*?)"', content, re.IGNORECASE)
-        desc = desc_match.group(1) if desc_match else "Read pilgrimage guide and yatra travel tips from Ayodhya Dharshan travels."
+        desc_match = re.search(r'<meta\s+name="description"\s+content="([^"]*)"', content, re.IGNORECASE)
+        desc = desc_match.group(1).strip() if desc_match else "Read pilgrimage guide and yatra travel tips from Ayodhya Dharshan travels."
         
         link = f"{site_url}/{filename}"
         
         rss_items.append(f"""    <item>
-      <title>{escape(title)}</title>
+      <title>{escape(unescape(title))}</title>
       <link>{link}</link>
       <guid>{link}</guid>
-      <description>{escape(desc)}</description>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 +0530</pubDate>
+      <description>{escape(unescape(desc))}</description>
+      <pubDate>Tue, 01 Dec 2026 13:30:00 +0530</pubDate>
     </item>""")
         
     rss_xml = f"""<?xml version="1.0" encoding="UTF-8" ?>

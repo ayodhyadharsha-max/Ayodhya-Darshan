@@ -200,7 +200,7 @@ print("\nDetailed Issues:")
 for issue in issues:
     print(f"[{issue[0]}] [{issue[1]}] {issue[2]}: {issue[3]}")
 
-# Check sitemap.xml
+    # Check sitemap.xml
 sitemap_path = os.path.join(repo_dir, 'sitemap.xml')
 if os.path.exists(sitemap_path):
     tree = ET.parse(sitemap_path)
@@ -209,18 +209,23 @@ if os.path.exists(sitemap_path):
     urls_in_sitemap = [loc.text for loc in root.findall('ns:url/ns:loc', namespace)]
     print(f"\nSitemap.xml contains {len(urls_in_sitemap)} URLs.")
     
+    SITEMAP_EXCLUDED = {'feedback.html', 'thankyou.html', 'ayodhya-dharshan-tour-package.html'}
     missing_from_sitemap = []
     for f_name in html_files:
-        if f_name.startswith('google'):
+        if f_name.startswith('google') or f_name in SITEMAP_EXCLUDED:
             continue
         expected_url = f'https://www.ayodhyadharshan.com/{f_name}'
         if expected_url not in urls_in_sitemap and (f_name != 'index.html' or 'https://www.ayodhyadharshan.com/' not in urls_in_sitemap):
             missing_from_sitemap.append(f_name)
+
+    unwanted_in_sitemap = [u for u in urls_in_sitemap if any(u.endswith('/' + ex) for ex in SITEMAP_EXCLUDED)]
+    if unwanted_in_sitemap:
+        print(f"\nSITEMAP WARNING: {len(unwanted_in_sitemap)} noindex/redirect URLs found in sitemap.xml: {unwanted_in_sitemap}")
     
     if missing_from_sitemap:
         print(f"\nSITEMAP WARNING: {len(missing_from_sitemap)} HTML files missing from sitemap.xml:")
         for m in missing_from_sitemap:
             print(f"  - {m}")
     else:
-        print("\nSITEMAP SUCCESS: All HTML files are included in sitemap.xml!")
+        print("\nSITEMAP SUCCESS: All indexable HTML files are included in sitemap.xml (zero redirects/noindex)!")
 
