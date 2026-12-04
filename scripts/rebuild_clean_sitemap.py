@@ -4,7 +4,7 @@ from datetime import datetime
 
 ROOT_DIR = "/Users/rishabhjaiswal/ayodhya-darshan"
 BASE_URL = "https://www.ayodhyadharshan.com"
-TODAY = "2026-12-01"
+TODAY = datetime.now().strftime("%Y-%m-%d")
 
 # Strictly exclude non-indexable (noindex), utility, or 301-redirected files from sitemap.xml
 EXCLUDED_FILES = {
