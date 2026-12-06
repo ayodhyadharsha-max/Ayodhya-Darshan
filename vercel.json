@@ -9,6 +9,11 @@
       "source": "/ayodhya-dharshan-tour-package.html",
       "destination": "/ayodhya-tour-package.html",
       "permanent": true
+    },
+    {
+      "source": "/yatra-cost-calculator.html",
+      "destination": "/services.html",
+      "permanent": true
     }
   ],
   "headers": [

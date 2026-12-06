@@ -19,7 +19,7 @@ def get_priority_and_freq(fname):
         return "1.0", "daily"
     if fname in ("ayodhya-tour-package.html", "ayodhya-same-day-tour.html", "services.html", "destinations.html"):
         return "0.95", "weekly"
-    if fname.endswith("-tour-package.html") or fname == "ayodhya-guide.html" or fname == "yatra-cost-calculator.html":
+    if fname.endswith("-tour-package.html") or fname == "ayodhya-guide.html":
         return "0.85", "weekly"
     if fname.startswith("blog-"):
         return "0.75", "monthly"
