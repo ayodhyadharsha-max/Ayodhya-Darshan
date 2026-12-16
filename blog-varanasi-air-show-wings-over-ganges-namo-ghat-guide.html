@@ -481,23 +481,23 @@
         <form class="space-y-4">
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
-              <label class="block text-xs uppercase font-semibold text-amber-200 mb-1">Your Name</label>
-              <input type="text" name="name" required placeholder="e.g. Rajesh Sharma" class="w-full px-4 py-2 rounded bg-amber-800/80 border border-amber-700 text-white placeholder-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-400 text-sm">
+              <label for="fld-name-1" class="block text-xs uppercase font-semibold text-amber-200 mb-1">Your Name</label>
+              <input id="fld-name-1" type="text" name="name" required placeholder="e.g. Rajesh Sharma" class="w-full px-4 py-2 rounded bg-amber-800/80 border border-amber-700 text-white placeholder-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-400 text-sm">
             </div>
             <div>
-              <label class="block text-xs uppercase font-semibold text-amber-200 mb-1">WhatsApp Mobile Number</label>
-              <input type="tel" name="phone" required placeholder="e.g. +91 98765 43210" class="w-full px-4 py-2 rounded bg-amber-800/80 border border-amber-700 text-white placeholder-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-400 text-sm">
+              <label for="fld-phone-2" class="block text-xs uppercase font-semibold text-amber-200 mb-1">WhatsApp Mobile Number</label>
+              <input id="fld-phone-2" type="tel" name="phone" required placeholder="e.g. +91 98765 43210" class="w-full px-4 py-2 rounded bg-amber-800/80 border border-amber-700 text-white placeholder-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-400 text-sm">
             </div>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
-              <label class="block text-xs uppercase font-semibold text-amber-200 mb-1">Travel Date</label>
-              <input type="date" name="date" required value="2026-10-25" class="w-full px-4 py-2 rounded bg-amber-800/80 border border-amber-700 text-white focus:outline-none focus:ring-2 focus:ring-amber-400 text-sm">
+              <label for="fld-date-3" class="block text-xs uppercase font-semibold text-amber-200 mb-1">Travel Date</label>
+              <input id="fld-date-3" type="date" name="date" required value="2026-10-25" class="w-full px-4 py-2 rounded bg-amber-800/80 border border-amber-700 text-white focus:outline-none focus:ring-2 focus:ring-amber-400 text-sm">
             </div>
             <div>
-              <label class="block text-xs uppercase font-semibold text-amber-200 mb-1">Select Tour Package or Cab</label>
-              <select name="vehicle" class="w-full px-4 py-2 rounded bg-amber-800/80 border border-amber-700 text-white focus:outline-none focus:ring-2 focus:ring-amber-400 text-sm">
+              <label for="fld-vehicle-4" class="block text-xs uppercase font-semibold text-amber-200 mb-1">Select Tour Package or Cab</label>
+              <select id="fld-vehicle-4" name="vehicle" class="w-full px-4 py-2 rounded bg-amber-800/80 border border-amber-700 text-white focus:outline-none focus:ring-2 focus:ring-amber-400 text-sm">
                 <option value="Ayodhya Varanasi Tour Package (Combined 4 Days)">Ayodhya Varanasi Tour Package (Combined 4 Days - ₹6,999)</option>
                 <option value="Varanasi Tour Package (Air Show + Kashi Darshan)">Varanasi Tour Package (Air Show + Kashi Darshan - ₹2,999)</option>
                 <option value="Ayodhya Tour Package (Ram Mandir Special)">Ayodhya Tour Package (Ram Mandir Special - ₹3,499)</option>
@@ -548,6 +548,26 @@
       </div>
     </div>
   </article>
+
+<section class="section" style="padding-top:12px; padding-bottom:44px;">
+  <div class="container" style="max-width:860px; margin:0 auto;">
+    <h2 style="color:var(--maroon, #7A1C1C); font-size:1.7rem; margin-bottom:18px;">Frequently Asked Questions</h2>
+    <div style="display:grid; gap:12px;">
+      <details style="background:#FFFDF8; border:1px solid #e5d5c3; border-radius:8px; padding:14px 18px;" open>
+        <summary style="font-weight:700; color:#7A1C1C; cursor:pointer; font-size:1.02rem;">Is there any ticket or pass required for the Varanasi Air Show?</summary>
+        <p style="margin:10px 0 0; color:#444; font-size:0.95rem; line-height:1.65;">No. Entry to watch the Varanasi Air Show is completely free of cost for the general public from all open ghats and public viewing areas. Beware of fraudulent agents claiming to sell VIP passes or tickets.</p>
+      </details>
+      <details style="background:#FFFDF8; border:1px solid #e5d5c3; border-radius:8px; padding:14px 18px;">
+        <summary style="font-weight:700; color:#7A1C1C; cursor:pointer; font-size:1.02rem;">Which aircraft are participating in Wings Over Ganges?</summary>
+        <p style="margin:10px 0 0; color:#444; font-size:0.95rem; line-height:1.65;">The lineup includes frontline fighter jets (Rafale, Sukhoi Su-30MKI, indigenous LCA Tejas), the world-famous Surya Kiran Aerobatic Team (SKAT) flying Hawk Mk132 jets, Sarang Helicopter Display Team (ALH Dhruv), LCH Prachand attack helicopters, C-295 and IL-76 transports, and Akash Ganga skydiving commandos.</p>
+      </details>
+      <details style="background:#FFFDF8; border:1px solid #e5d5c3; border-radius:8px; padding:14px 18px;">
+        <summary style="font-weight:700; color:#7A1C1C; cursor:pointer; font-size:1.02rem;">What are the best places in Varanasi to watch the Air Show?</summary>
+        <p style="margin:10px 0 0; color:#444; font-size:0.95rem; line-height:1.65;">The best vantage points are Namo Ghat (the official demonstration center), Rajghat, Malviya Bridge walkway, licensed Ganga river tourist boats/bajras, and the vast eastern sand banks across the river for clear, unobstructed panoramic views.</p>
+      </details>
+    </div>
+  </div>
+</section>
 </main>
 
 <!-- ===== SACRED YATRA CIRCUITS & GUIDES FOOTER NAV ===== -->

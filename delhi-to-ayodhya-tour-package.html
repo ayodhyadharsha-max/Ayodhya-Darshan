@@ -312,18 +312,18 @@
           <input type="hidden" name="city" value="Delhi to Ayodhya Tour">
           
           <div>
-            <label style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Your Name</label>
-            <input type="text" name="name" required placeholder="Enter full name" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
+            <label for="fld-name-1" style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Your Name</label>
+            <input id="fld-name-1" type="text" name="name" required placeholder="Enter full name" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
           </div>
           
           <div>
-            <label style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Phone Number (WhatsApp)</label>
-            <input type="tel" name="phone" required placeholder="Enter mobile number" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
+            <label for="fld-phone-2" style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Phone Number (WhatsApp)</label>
+            <input id="fld-phone-2" type="tel" name="phone" required placeholder="Enter mobile number" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
           </div>
 
           <div>
-            <label style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Preferred Mode of Travel</label>
-            <select name="travel_mode" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit; background:white;">
+            <label for="fld-travel_mode-3" style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Preferred Mode of Travel</label>
+            <select id="fld-travel_mode-3" name="travel_mode" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit; background:white;">
               <option value="flight">By Flight (1.5 Hours)</option>
               <option value="train">By Train (Vande Bharat / Express)</option>
               <option value="none">Only Local Arrangements (Hotel + Cab)</option>
@@ -332,12 +332,12 @@
 
           <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
             <div>
-              <label style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">No. of Yatris</label>
-              <input type="number" name="people" min="1" required value="2" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
+              <label for="fld-people-4" style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">No. of Yatris</label>
+              <input id="fld-people-4" type="number" name="people" min="1" required value="2" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
             </div>
             <div>
-              <label style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Travel Dates</label>
-              <input type="text" name="dates" placeholder="e.g. Oct 15" required style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
+              <label for="fld-dates-5" style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Travel Dates</label>
+              <input id="fld-dates-5" type="text" name="dates" placeholder="e.g. Oct 15" required style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
             </div>
           </div>
 
@@ -440,6 +440,7 @@
         <summary style="font-weight:700; color:#78350f; cursor:pointer;">Can we combine Ayodhya with Kashi Vishwanath (Varanasi)?</summary>
         <div style="margin-top:10px; color:#444; font-size:0.95rem; line-height:1.6;">Yes! Our 4-day Delhi–Ayodhya–Varanasi circuit covers Ram Mandir, Saryu Aarti, private AC cab transit to Varanasi (approx 4 hours), Kashi Vishwanath darshan, and Dashashwamedh Ghat Ganga Aarti, with return departure from Varanasi Airport (VNS).</div>
       </details>
+      <details style="background:#fff; border:1px solid #fed7aa; border-radius:8px; padding:16px; margin-top:12px;"><summary style="font-weight:700; color:#78350f; cursor:pointer;">How much does a Delhi to Ayodhya package cost?</summary><div style="margin-top:10px; color:#444; font-size:0.95rem; line-height:1.6;">Fares start from ₹6,500 per person for train-based budget packages, and range from ₹16,000 to ₹25,000 for luxury, flight-inclusive custom packages.</div></details>
     </div>
   </div>
 </section>

@@ -295,18 +295,18 @@
           <input type="hidden" name="city" value="Patna to Ayodhya Tour">
           
           <div>
-            <label style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Your Name</label>
-            <input type="text" name="name" required placeholder="Enter full name" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
+            <label for="fld-name-1" style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Your Name</label>
+            <input id="fld-name-1" type="text" name="name" required placeholder="Enter full name" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
           </div>
           
           <div>
-            <label style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Phone Number (WhatsApp)</label>
-            <input type="tel" name="phone" required placeholder="Enter mobile number" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
+            <label for="fld-phone-2" style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Phone Number (WhatsApp)</label>
+            <input id="fld-phone-2" type="tel" name="phone" required placeholder="Enter mobile number" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
           </div>
 
           <div>
-            <label style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Mode of Travel</label>
-            <select name="travel_mode" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit; background:white;">
+            <label for="fld-travel_mode-3" style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Mode of Travel</label>
+            <select id="fld-travel_mode-3" name="travel_mode" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit; background:white;">
               <option value="cab">By Private AC Road Cab (Direct)</option>
               <option value="train">By Train (Direct Express)</option>
               <option value="none">Only Local Arrangements (Hotel + Cab)</option>
@@ -315,12 +315,12 @@
 
           <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
             <div>
-              <label style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Yatris count</label>
-              <input type="number" name="people" min="1" required value="2" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
+              <label for="fld-people-4" style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Yatris count</label>
+              <input id="fld-people-4" type="number" name="people" min="1" required value="2" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
             </div>
             <div>
-              <label style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Travel Dates</label>
-              <input type="text" name="dates" placeholder="e.g. Nov 15" required style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
+              <label for="fld-dates-5" style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Travel Dates</label>
+              <input id="fld-dates-5" type="text" name="dates" placeholder="e.g. Nov 15" required style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
             </div>
           </div>
 
@@ -370,6 +370,8 @@
         <summary style="font-weight:700; color:#78350f; cursor:pointer;">Can we also include a stop at Buxar or Janakpur?</summary>
         <div style="margin-top:10px; color:#444; font-size:0.95rem; line-height:1.6;">Yes, custom extended itineraries covering Tadaka Vadh Ashram in Buxar or Sitamarhi / Janakpur Dham can be arranged upon request.</div>
       </details>
+      <details style="background:#fff; border:1px solid #fed7aa; border-radius:8px; padding:16px; margin-top:12px;"><summary style="font-weight:700; color:#78350f; cursor:pointer;">How to travel from Patna to Ayodhya?</summary><div style="margin-top:10px; color:#444; font-size:0.95rem; line-height:1.6;">Patna and Ayodhya are well connected by direct trains taking 6-7 hours. Alternatively, you can book our private AC Sedan/SUV cab to travel via NH 27 (approx 8 hours).</div></details>
+      <details style="background:#fff; border:1px solid #fed7aa; border-radius:8px; padding:16px; margin-top:12px;"><summary style="font-weight:700; color:#78350f; cursor:pointer;">What is the price of an Ayodhya tour package from Patna?</summary><div style="margin-top:10px; color:#444; font-size:0.95rem; line-height:1.6;">Budget packages start from ₹4,200 per person using train transit. Private road-based AC cab packages start from ₹7,500 per person.</div></details>
     </div>
   </div>
 </section>

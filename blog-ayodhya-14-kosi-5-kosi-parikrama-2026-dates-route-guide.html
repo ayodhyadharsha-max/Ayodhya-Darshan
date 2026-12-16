@@ -376,23 +376,23 @@
         <form class="space-y-4">
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
-              <label class="block text-xs uppercase font-semibold text-amber-200 mb-1">Your Name</label>
-              <input type="text" name="name" required placeholder="e.g. Anand Kumar" class="w-full px-4 py-2 rounded bg-amber-800/80 border border-amber-700 text-white placeholder-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-400 text-sm">
+              <label for="fld-name-1" class="block text-xs uppercase font-semibold text-amber-200 mb-1">Your Name</label>
+              <input id="fld-name-1" type="text" name="name" required placeholder="e.g. Anand Kumar" class="w-full px-4 py-2 rounded bg-amber-800/80 border border-amber-700 text-white placeholder-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-400 text-sm">
             </div>
             <div>
-              <label class="block text-xs uppercase font-semibold text-amber-200 mb-1">WhatsApp Mobile Number</label>
-              <input type="tel" name="phone" required placeholder="e.g. +91 98765 43210" class="w-full px-4 py-2 rounded bg-amber-800/80 border border-amber-700 text-white placeholder-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-400 text-sm">
+              <label for="fld-phone-2" class="block text-xs uppercase font-semibold text-amber-200 mb-1">WhatsApp Mobile Number</label>
+              <input id="fld-phone-2" type="tel" name="phone" required placeholder="e.g. +91 98765 43210" class="w-full px-4 py-2 rounded bg-amber-800/80 border border-amber-700 text-white placeholder-amber-300 focus:outline-none focus:ring-2 focus:ring-amber-400 text-sm">
             </div>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
-              <label class="block text-xs uppercase font-semibold text-amber-200 mb-1">Travel Date</label>
-              <input type="date" name="date" required value="2026-11-18" class="w-full px-4 py-2 rounded bg-amber-800/80 border border-amber-700 text-white focus:outline-none focus:ring-2 focus:ring-amber-400 text-sm">
+              <label for="fld-date-3" class="block text-xs uppercase font-semibold text-amber-200 mb-1">Travel Date</label>
+              <input id="fld-date-3" type="date" name="date" required value="2026-11-18" class="w-full px-4 py-2 rounded bg-amber-800/80 border border-amber-700 text-white focus:outline-none focus:ring-2 focus:ring-amber-400 text-sm">
             </div>
             <div>
-              <label class="block text-xs uppercase font-semibold text-amber-200 mb-1">Select Package or Service</label>
-              <select name="package" class="w-full px-4 py-2 rounded bg-amber-800/80 border border-amber-700 text-white focus:outline-none focus:ring-2 focus:ring-amber-400 text-sm">
+              <label for="fld-package-4" class="block text-xs uppercase font-semibold text-amber-200 mb-1">Select Package or Service</label>
+              <select id="fld-package-4" name="package" class="w-full px-4 py-2 rounded bg-amber-800/80 border border-amber-700 text-white focus:outline-none focus:ring-2 focus:ring-amber-400 text-sm">
                 <option value="14 Kosi & 5 Kosi Parikrama Special Package (₹3,999)">14 Kosi &amp; 5 Kosi Parikrama Special Package (₹3,999 / person)</option>
                 <option value="Classic 2D/1N Ayodhya Tour Package (₹3,499)">Classic 2D/1N Ayodhya Tour Package (₹3,499 / person)</option>
                 <option value="Combined Ayodhya & Varanasi Tour Package (₹6,999)">Combined Ayodhya &amp; Varanasi Tour Package (₹6,999 / person)</option>
@@ -436,6 +436,22 @@
       </div>
     </div>
   </article>
+
+<section class="section" style="padding-top:12px; padding-bottom:44px;">
+  <div class="container" style="max-width:860px; margin:0 auto;">
+    <h2 style="color:var(--maroon, #7A1C1C); font-size:1.7rem; margin-bottom:18px;">Frequently Asked Questions</h2>
+    <div style="display:grid; gap:12px;">
+      <details style="background:#FFFDF8; border:1px solid #e5d5c3; border-radius:8px; padding:14px 18px;" open>
+        <summary style="font-weight:700; color:#7A1C1C; cursor:pointer; font-size:1.02rem;">What is the total distance of 14 Kosi and 5 Kosi Parikramas?</summary>
+        <p style="margin:10px 0 0; color:#444; font-size:0.95rem; line-height:1.65;">The 14 Kosi Parikrama covers approximately 42 to 45 kilometers around the outer boundary of greater Ayodhya. The 5 Kosi Parikrama covers approximately 15 kilometers encircling the core sacred temples including Ram Janmabhoomi and Hanuman Garhi.</p>
+      </details>
+      <details style="background:#FFFDF8; border:1px solid #e5d5c3; border-radius:8px; padding:14px 18px;">
+        <summary style="font-weight:700; color:#7A1C1C; cursor:pointer; font-size:1.02rem;">What is the exact route for 14 Kosi Parikrama in Ayodhya?</summary>
+        <p style="margin:10px 0 0; color:#444; font-size:0.95rem; line-height:1.65;">The 14 Kosi route begins at Naya Ghat (Saryu River), passes through Karsevakpuram, Surya Kund, Darshan Nagar, Naka Hanuman Garhi, Guptar Ghat, Rajghat, and completes the loop back at Naya Ghat.</p>
+      </details>
+    </div>
+  </div>
+</section>
 </main>
 
 <!-- ===== SACRED YATRA CIRCUITS & GUIDES FOOTER NAV ===== -->

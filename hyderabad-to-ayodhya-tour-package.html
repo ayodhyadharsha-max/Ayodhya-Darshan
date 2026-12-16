@@ -306,18 +306,18 @@
           <input type="hidden" name="city" value="Hyderabad to Ayodhya Tour">
           
           <div>
-            <label style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Your Name</label>
-            <input type="text" name="name" required placeholder="Enter full name" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
+            <label for="fld-name-1" style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Your Name</label>
+            <input id="fld-name-1" type="text" name="name" required placeholder="Enter full name" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
           </div>
           
           <div>
-            <label style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Phone Number (WhatsApp)</label>
-            <input type="tel" name="phone" required placeholder="Enter mobile number" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
+            <label for="fld-phone-2" style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Phone Number (WhatsApp)</label>
+            <input id="fld-phone-2" type="tel" name="phone" required placeholder="Enter mobile number" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
           </div>
 
           <div>
-            <label style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Mode of Travel</label>
-            <select name="travel_mode" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit; background:white;">
+            <label for="fld-travel_mode-3" style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Mode of Travel</label>
+            <select id="fld-travel_mode-3" name="travel_mode" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit; background:white;">
               <option value="flight">By Direct Flight (2 Hours)</option>
               <option value="train">By Train (Direct Express trains)</option>
               <option value="none">Only Local Arrangements (Hotel + Cab)</option>
@@ -326,12 +326,12 @@
 
           <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
             <div>
-              <label style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Yatris count</label>
-              <input type="number" name="people" min="1" required value="2" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
+              <label for="fld-people-4" style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Yatris count</label>
+              <input id="fld-people-4" type="number" name="people" min="1" required value="2" style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
             </div>
             <div>
-              <label style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Travel Dates</label>
-              <input type="text" name="dates" placeholder="e.g. Nov 15" required style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
+              <label for="fld-dates-5" style="display:block; font-weight:600; margin-bottom:4px; font-size:0.9rem;">Travel Dates</label>
+              <input id="fld-dates-5" type="text" name="dates" placeholder="e.g. Nov 15" required style="width:100%; padding:10px; border-radius:var(--r-sm); border:1px solid var(--line); font-family:inherit;">
             </div>
           </div>
 
@@ -421,6 +421,8 @@
         <summary style="font-weight:700; color:#78350f; cursor:pointer;">Are private Innova Crysta cabs available for family groups?</summary>
         <div style="margin-top:10px; color:#444; font-size:0.95rem; line-height:1.6;">Yes, we have dedicated Toyota Innova Crysta and Maruti Ertiga AC vehicles available for families of 4 to 7 people, ensuring spacious comfort throughout intercity transfers.</div>
       </details>
+      <details style="background:#fff; border:1px solid #fed7aa; border-radius:8px; padding:16px; margin-top:12px;"><summary style="font-weight:700; color:#78350f; cursor:pointer;">Are there direct flights from Hyderabad to Ayodhya?</summary><div style="margin-top:10px; color:#444; font-size:0.95rem; line-height:1.6;">Yes, direct flights connect Hyderabad (HYD) to Ayodhya Airport (AYJ) in 2 hours. We coordinate flight ticketing and pick you up directly from Ayodhya Airport in a private AC cab.</div></details>
+      <details style="background:#fff; border:1px solid #fed7aa; border-radius:8px; padding:16px; margin-top:12px;"><summary style="font-weight:700; color:#78350f; cursor:pointer;">What is the price of an Ayodhya tour package from Hyderabad?</summary><div style="margin-top:10px; color:#444; font-size:0.95rem; line-height:1.6;">Budget train-based packages start from ₹8,200 per person. Standard and premium flight-inclusive packages range from ₹15,500 to ₹27,000 per person.</div></details>
     </div>
   </div>
 </section>
